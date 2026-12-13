@@ -1,1 +1,2 @@
 This is our contact file.
+Now this line was added.
